@@ -21,3 +21,4 @@ Group Order Split helps students who want to buy from an online store together t
 3. Ask a teammate to review it. They write comments that start with Must fix, Suggestion or Question and give a reason, then approve. Never merge your own pull request.
 
 ## Team
+- نواف علي ال بشير (Class 203): Product Owner, Software Developer, QA Tester and QA Engineer (solo project)
